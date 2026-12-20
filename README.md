@@ -1,6 +1,6 @@
 <h1 align="center">陈炳翰 · Chen Binghan</h1>
 
-<p align="center">计算机科学本科生，在马来西亚读书。做 Windows 桌面工具、自动化脚本和 AI / 机器人小型研究。<br>
+<p align="center">计算机科学本科生，在马来西亚读书。做 Windows 桌面工具、自动化脚本和 AI / 机器人小型研究。曾在复旦大学智能机器人研究院实习，做具身智能评测。<br>
 <em>CS undergrad in Malaysia building Windows desktop tools, automation and small AI / robotics research prototypes.</em></p>
 
 <p align="center">
